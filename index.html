@@ -1,0 +1,1655 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAKiElEQVR4nO3dL6+cVR4H8NNmNxgMQTRUItZsUkUVwexrwFxXU7Vm0xewghdAMCjMdTW8BgxBFXWTmhVISAXBYDYVXcEODLd3Zp4/5//v87FtZ87c9Pt9fufMM3PvpYk8/OTZm9ZrYH4/fvv5vdZryGXIFyLo9GjEYhhmwULPSEYpg64XKfTMoOcy6G5hQs/MeiuDbhYj+ETSSxE0X4TgE1nrImj25CWC//6HH+V+SHjLzz98n/0xWxVB9SfNFXxhpye5SqF2EVR9sr3hF3pGsLcMapZAlSfaE3yhZ2R7yqBGERR/gq3hF3xmsrUISpdA0QdfG36hJ4K1ZVCyBIo88JarvvATyZaJoEQRZH9AV31YrvU0kPXB1oRf8OEPa4ogZwncz/VAwg/brclEzpvoshSA8MN+LUpg9yixdCGCD8st3RLs3Q7smgCEH8pYmpm9k8DmAhB+KKtGCWwqAOGHOkqXQLZ3AW4TfsijZJZWF8CSphF+yGtJprZMAasKQPihnRIlsLgAhB/ay10C2c4AhB/qyJm1RQXgizthLEsze7EAjP7Qn1xbgd1bAOGHNnJk72wBXGoQ4Ye2LmXwUoaL3QgE9O9kAbj6wxj2TAEmAAjszgJw9YexbJ0CVk8Awg992pLNtwrATT8wp7uy7QwAAltVAMZ/6NvajP6pAIz/MLfbGV88Abj6wxjWZNUZAAT2ewEY/yGG46wvmgCM/zCWpZm1BYDA7qdk/IdoDpm/OAEY/2FMS7JrCwCBKQAITAFAYAoAArt/7h0AB4Bzu7m+ar0ECjuX4YefPHtjAgjqEH4lEJsCCOh26JVAXH9pvQDqORf0w589evK81nLogAIIYulV/ub6aooSePXym03/7sHf/5F5JX1TAAGsHfFHKoGtQV/7eLMWgwKY3Nb9fc8lkDv0a59zpjJQAJPKcbDX07lAi9CfMlMZKIAJ5T7VbzUN9BT6U0YvA28DTqbUW3o13yp89fKbIcJ/24jrVgATKR3S0o8/YoDuMtLrUACTqHWFLvE8IwVmjRFelzOAwbW4iy/X4WDv4cjl8Dp7PCMwAQys9S28e54/SviP9fiaFcCgWof/YMs6egxCLb29dgUwoF7Cf7B0PSPsiWvo6eegAAbTW/gPLq2rl//wPenhZ+IQcBC9Bv/YqcPBHv6j9+rVy2+aHg6aAAYwQviPHa9X+C9r+TNSAJ0bLfwHN9dXwr9Cq5+VLUDHRg1/Sik9ePx092O8evHVfzMspZoHj5++s+fft9gOKIAOjRz8lPaHf7TgHxzWvacIapeAAuhM5PCPGvzb9hZBzRJwBtAR4Z/LntdU60xAAXQicvi5W40SUAAdiB7+Ga/+B3tfW+kScAbQ0OjBT8mVv4aSZwImgEZmCH8OM1/9D3p+jQqggVnC7+pfT6mtgAKoTPjZqkQJKICKhJ+9cpeAQ8AKZgk+8zEBFDZb+F3928s5BSiAgmYLP/NRAIXMGH5X/37kmgKcAWQ2Y/CZlwkgo5nD7+rfnxxTgALIZObwMy9bgAxmD38PV/9HT57/p/UaTrm5vvpbq+fe+zkBE8BOs4efuZkANhJ8ZmAC2CBS+HsY/zlvz2GgAlgpUviZny3ACsLfTsuDtpkpgAWiBt/4P46t7wbYAlwQNfzEoADOEH5mpwBOiB5+4/94trwboADuED38xOEQ8IjgE40J4P+En4gUQBJ+4gpfAMJPZKHPAIT/bj2+A1D748Cj3nm49oagkAUg+PCbcFsA4Yc/hCoA4Yc/C1MAwg9vm/4MQPDnMOqhXO+mngCEH86btgCEHy6bdgvw6MnzVX//5vrqdaGljOivrRdAHdNOAMBlCgACUwAQmAKAwBQABDbtuwBs9+rFV68fPH7a1TsBfjnoMmu/GtwEAIEpAAhMAUBgCgACcwjIEHo6aJuJCYA7vXrxlc9GDMYvBwVWsQWo4Ovvfvo15+N9+vEH7+Z8POIyART09Xc//Zo7/CUf9zbbgHFsGf9TUgAQmgIopMYVusZzMDcFwFm2Af3bOv6npAAgNO8CMAS/G7AMEwAX2Qb0a8/4n5ICgNAUAIuYAvqz9+qfkgKA0BwCsljLrwqLcii3VI6rf0omAAhNAbCKs4D2cl39U1IAEJoCYDVTQDs5r/4pKQA2UgL15Q5/SgqAHb784rNfWq8hihLhT0kB0NiDx0/fab2G0np+jQqAXUwB5ZW6+qekAMhgbwn0fIXca+9rKxn+lBQAmZgE8isd/pQUABntKYEZp4A9r6lG+FNSAGS2twRmKIK9r6NW+FNSAMXU+O7+1r8f4NTz5zgTGLEIcqy7ZvhT8mlACvnyi89++ee//v3enscYsQT2qB3+lEwARX368QfvlrhKl3rcLc6txcHgci3Cn5IJoIpewlrSqdf4acPvEBhFq/CnZAKgAp8bOK1l+FNSAFSiBN7WOvwp2QJQ0aEEom8Jegj+gQmA6iJPAz2FPyUFQCMRS6C38KdkC0BDUbYEPQb/QAHQ3KxF0HPwDxQA3ZilCEYI/oECoDujFsFIwT9QAHTr+KCw1zIYMfTHFABD6KkMRg/9MQXAcFqUwUyhP6YAGNqp+wm2FsOsQT9FATClczcaPXryvMvzhBbcCQiBKQAITAFAYAoAAlMAEJgCgMAUAASmACAwBQCBKQAITAFAYAoAAlMAEJgCgMAUAATm+wAm0OLz7TfXV+F+sceMTACDa/XlFr5UYw4KYGCtQ9j6+dlPAQyql/D1sg62UQAQmAKAwBQABKYAIDAFAIEpAAhMAUBgCgACUwAQmAKAwBQABKYAIDAFAIEpAAhMAUBgCgACUwAQmAKAwO7/+O3n90794c8/fF9zLUBm5zL847ef3zMBQGAKAAJTABCYAoDALhaAg0AY05Ls3k/pt9PA4qsBunHIvC0ABLaoAGwDYCxLM/t7AdgGQAzHWbcFgMAWF4BtAIxhTVb/VAC2ATC32xlftQUwBUDf1mbUGQAE9lYB2AbAnO7K9uoJwDYA+rQlm3cWwKUpQAlAXy5l8lSmnQFAYCcLwBQAY9h69U/JBDCsm+ur163XkFI/62CbswVgCuhb6/C1fn72Xf1TyjABKIG2WoVQ+NvLkb1F7/k//OTZm0t/5/0PP9q9GGCZJeFfck/PognAzUEwlqWZzXYIaCsAdeTM2uICWNIoSgDKyjX6H6yaAJQAtJM7/Clt2AIoAaivRPhTKngjkBKAPEpmaVMBLG0aJQD7LM3Q1nfqNk8ASgDKKh3+lHZuAZQAlFEj/CktvBPwkiV3Ch64YxBOW3OxzHGDXpZDwDULMQ3A3WqHP6WM7wIoAdiuRfhTyrQFOLZmO5CSLQGxrb0Y5v5cTpEP+awtgZQUAbFsmYJLfCiv6Kf8TAPwttZX/WPFP+a7ZRpISRkwl63nXqU/il/lc/5bSyAlRcDY9hx41/gejqpf9LGnCFJSBoxh77tcNb+Ap/o3/ewtgQNlQE9yvbVd+9u3mn3VV64iOKYUqKHEfSytvnav+Xf9lSgCGEXr79tsXgAHioBIWgf/oItFHFMEzKyX4B90tZjblAEz6C30x7pd2G3KgJH0HPpjQyzyNmVAj0YJ/bHhFnyOYqCGEYN+yv8AXqISmCuibMcAAAAASUVORK5CYII=" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bienes Raíces — Gestión Documental</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<script src="https://accounts.google.com/gsi/client" async></script>
+<style>
+  :root {
+    --bg:        #F7F5F0;
+    --surface:   #FFFFFF;
+    --surface2:  #F0EDE6;
+    --border:    #E2DDD4;
+    --border2:   #C8C2B8;
+    --text:      #1A1714;
+    --text2:     #6B6560;
+    --text3:     #A09990;
+    --accent:    #2D5FA6;
+    --accent-l:  #EBF0FA;
+    --accent-t:  #1A3D72;
+    --red:       #C0392B;
+    --red-l:     #FBEAE8;
+    --amber:     #B7690A;
+    --amber-l:   #FDF3E3;
+    --green:     #2D7A4F;
+    --green-l:   #E8F5EE;
+    --shadow:    0 1px 3px rgba(0,0,0,.07), 0 4px 12px rgba(0,0,0,.05);
+    --radius:    10px;
+    --radius-sm: 6px;
+    --font:      'DM Sans', sans-serif;
+    --font-d:    'DM Serif Display', serif;
+    --sidebar-w: 268px;
+    --transition: .18s ease;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* ── LAYOUT ── */
+  .app { display: flex; height: 100vh; overflow: hidden; }
+
+  /* ── SIDEBAR ── */
+  .sidebar {
+    width: var(--sidebar-w);
+    min-width: var(--sidebar-w);
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .sidebar-logo {
+    padding: 18px 16px 14px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .sidebar-logo-icon {
+    width: 32px; height: 32px;
+    background: var(--accent);
+    border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+  .sidebar-logo-text { font-family: var(--font-d); font-size: 15px; line-height: 1.2; color: var(--text); }
+  .sidebar-logo-sub  { font-size: 10px; color: var(--text3); font-weight: 400; }
+
+  .sidebar-search { padding: 10px 12px; border-bottom: 1px solid var(--border); position: relative; }
+  .sidebar-search input {
+    width: 100%; padding: 7px 10px 7px 30px;
+    font-size: 12px; font-family: var(--font);
+    border: 1px solid var(--border); border-radius: var(--radius-sm);
+    background: var(--bg); color: var(--text); outline: none;
+    transition: border-color var(--transition);
+  }
+  .sidebar-search input:focus { border-color: var(--accent); }
+  .sidebar-search .ico { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); font-size: 12px; color: var(--text3); pointer-events: none; }
+
+  .nav-section { padding: 4px 0; }
+  .nav-label { font-size: 10px; font-weight: 600; color: var(--text3); text-transform: uppercase; letter-spacing: .07em; padding: 8px 14px 3px; }
+  .nav-item {
+    display: flex; align-items: center; gap: 8px;
+    padding: 7px 14px; cursor: pointer;
+    font-size: 13px; color: var(--text2);
+    border-radius: 0; transition: background var(--transition), color var(--transition);
+    user-select: none;
+  }
+  .nav-item i { font-size: 14px; width: 16px; text-align: center; }
+  .nav-item:hover { background: var(--surface2); color: var(--text); }
+  .nav-item.active { background: var(--accent-l); color: var(--accent); font-weight: 500; }
+  .nav-badge {
+    margin-left: auto; font-size: 10px; padding: 1px 7px;
+    border-radius: 99px; font-weight: 600;
+  }
+  .badge-red   { background: var(--red-l);   color: var(--red); }
+  .badge-amber { background: var(--amber-l); color: var(--amber); }
+  .badge-blue  { background: var(--accent-l); color: var(--accent); }
+
+  .prop-tree { flex: 1; overflow-y: auto; padding: 6px 0; border-top: 1px solid var(--border); }
+  .prop-tree::-webkit-scrollbar { width: 4px; }
+  .prop-tree::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+
+  .prop-header {
+    display: flex; align-items: center; gap: 7px;
+    padding: 7px 14px; cursor: pointer; user-select: none;
+    transition: background var(--transition);
+  }
+  .prop-header:hover { background: var(--surface2); }
+  .prop-header.active { background: var(--accent-l); }
+  .prop-chevron { font-size: 10px; color: var(--text3); transition: transform .2s; flex-shrink: 0; }
+  .prop-chevron.open { transform: rotate(90deg); }
+  .prop-icon { font-size: 14px; color: var(--accent); flex-shrink: 0; }
+  .prop-name { font-size: 13px; font-weight: 500; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .prop-count { font-size: 10px; color: var(--text3); flex-shrink: 0; }
+  .alert-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+  .alert-dot.red   { background: var(--red); }
+  .alert-dot.amber { background: var(--amber); }
+  .alert-dot.none  { display: none; }
+
+  .cat-row {
+    display: flex; align-items: center; gap: 7px;
+    padding: 6px 14px 6px 36px; cursor: pointer;
+    font-size: 12px; color: var(--text2);
+    transition: background var(--transition), color var(--transition);
+  }
+  .cat-row i { font-size: 12px; width: 14px; text-align: center; }
+  .cat-row:hover { background: var(--surface2); color: var(--text); }
+  .cat-row.active { color: var(--accent); font-weight: 500; }
+  .cat-row .cat-count { margin-left: auto; font-size: 10px; color: var(--text3); }
+
+  .prop-edit-btn {
+    display: none; align-items: center; justify-content: center;
+    width: 22px; height: 22px; border-radius: 4px;
+    font-size: 11px; color: var(--text3); flex-shrink: 0;
+    cursor: pointer; transition: all var(--transition);
+  }
+  .prop-edit-btn:hover { background: var(--accent-l); color: var(--accent); }
+  .prop-header:hover .prop-edit-btn,
+  .prop-header.active .prop-edit-btn { display: flex; }
+
+  .prop-actions-bar {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 14px 6px 36px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 2px;
+  }
+  .prop-action-link {
+    display: flex; align-items: center; gap: 5px;
+    font-size: 11px; color: var(--text3); cursor: pointer;
+    padding: 4px 8px; border-radius: var(--radius-sm);
+    transition: all var(--transition); border: 1px solid transparent;
+    font-weight: 500;
+  }
+  .prop-action-link:hover { background: var(--surface2); color: var(--text); border-color: var(--border); }
+  .prop-action-link.edit:hover { color: var(--accent); background: var(--accent-l); border-color: var(--accent-l); }
+  .prop-action-link.del:hover  { color: var(--red);   background: var(--red-l);   border-color: var(--red-l); }
+
+  .add-prop-btn {
+    margin: 10px 12px 12px;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 8px 12px; font-size: 12px; font-family: var(--font); font-weight: 500;
+    border: 1px solid var(--accent); border-radius: var(--radius-sm);
+    cursor: pointer; background: var(--accent); color: #fff;
+    transition: background var(--transition);
+  }
+  .add-prop-btn:hover { background: var(--accent-t); }
+
+  /* ── MAIN ── */
+  .main { flex: 1; display: flex; flex-direction: column; overflow: hidden; min-width: 0; }
+  .topbar {
+    display: flex; flex-direction: column;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+    flex-shrink: 0;
+  }
+  .topbar-row1 {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 24px 10px;
+  }
+  .topbar-row2 {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 0 24px 12px;
+    min-height: 0;
+  }
+  .topbar-row2:empty { display: none; }
+  .topbar-row2-left  { display: flex; align-items: center; gap: 8px; flex: 1; }
+  .topbar-row2-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+  .breadcrumb { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text2); flex: 1; min-width: 0; }
+  .bc-link { cursor: pointer; transition: color var(--transition); white-space: nowrap; }
+  .bc-link:hover { color: var(--accent); }
+  .bc-sep { color: var(--text3); }
+  .bc-active { font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 14px; }
+
+  .topbar-search { position: relative; }
+  .topbar-search input {
+    padding: 7px 12px 7px 32px; font-size: 13px; font-family: var(--font);
+    border: 1px solid var(--border); border-radius: var(--radius-sm);
+    background: var(--surface2); color: var(--text); outline: none;
+    width: 260px; transition: all var(--transition);
+  }
+  .topbar-search input:focus { background: var(--surface); border-color: var(--accent); width: 340px; }
+  .topbar-search .si { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); font-size: 13px; color: var(--text3); pointer-events: none; }
+
+  .btn {
+    display: flex; align-items: center; gap: 5px;
+    padding: 7px 13px; font-size: 12px; font-family: var(--font); font-weight: 500;
+    border: 1px solid var(--border2); border-radius: var(--radius-sm);
+    cursor: pointer; background: var(--surface); color: var(--text2);
+    transition: all var(--transition); white-space: nowrap;
+  }
+  .btn:hover { background: var(--surface2); color: var(--text); }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary:hover { background: var(--accent-t); border-color: var(--accent-t); }
+  .btn.danger { color: var(--red); border-color: #f0c0bc; }
+  .btn.danger:hover { background: var(--red-l); }
+
+  .content { flex: 1; overflow-y: auto; padding: 24px; }
+  .content::-webkit-scrollbar { width: 6px; }
+  .content::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+
+  /* ── DASHBOARD ── */
+  .metrics-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-bottom: 24px; }
+  .metric-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 14px 16px;
+    box-shadow: var(--shadow);
+  }
+  .metric-label { font-size: 11px; color: var(--text3); margin-bottom: 4px; font-weight: 500; text-transform: uppercase; letter-spacing: .05em; }
+  .metric-val { font-family: var(--font-d); font-size: 28px; line-height: 1; }
+  .metric-val.red   { color: var(--red); }
+  .metric-val.amber { color: var(--amber); }
+  .metric-val.green { color: var(--green); }
+
+  .sec-title {
+    font-size: 11px; font-weight: 600; color: var(--text3);
+    text-transform: uppercase; letter-spacing: .07em;
+    margin-bottom: 10px;
+    display: flex; align-items: center; gap: 7px;
+  }
+  .sec-title i { font-size: 13px; }
+
+  .alert-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+  .alert-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 12px 14px;
+    display: flex; align-items: center; gap: 12px;
+    box-shadow: var(--shadow); transition: box-shadow var(--transition);
+  }
+  .alert-card:hover { box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+  .alert-card.urgent { border-left: 3px solid var(--red);   border-radius: 0 var(--radius) var(--radius) 0; }
+  .alert-card.warning{ border-left: 3px solid var(--amber); border-radius: 0 var(--radius) var(--radius) 0; }
+  .alert-card.ok     { border-left: 3px solid var(--green); border-radius: 0 var(--radius) var(--radius) 0; }
+  .alert-ico { font-size: 18px; flex-shrink: 0; }
+  .alert-ico.urgent  { color: var(--red); }
+  .alert-ico.warning { color: var(--amber); }
+  .alert-ico.ok      { color: var(--green); }
+  .alert-body { flex: 1; min-width: 0; }
+  .alert-name { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .alert-path { font-size: 11px; color: var(--text3); margin-top: 1px; }
+  .chip {
+    font-size: 10px; padding: 3px 9px; border-radius: 99px; font-weight: 600;
+    white-space: nowrap; flex-shrink: 0;
+  }
+  .chip-red   { background: var(--red-l);   color: var(--red); }
+  .chip-amber { background: var(--amber-l); color: var(--amber); }
+  .chip-green { background: var(--green-l); color: var(--green); }
+  .chip-gray  { background: var(--surface2); color: var(--text3); }
+  .chip-blue  { background: var(--accent-l); color: var(--accent); }
+  .alert-action { font-size: 13px; color: var(--text3); cursor: pointer; padding: 4px; border-radius: 4px; transition: color var(--transition), background var(--transition); flex-shrink: 0; }
+  .alert-action:hover { color: var(--accent); background: var(--accent-l); }
+
+  /* ── PROP SUMMARY CARDS ── */
+  .prop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .prop-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px;
+    cursor: pointer; box-shadow: var(--shadow);
+    transition: border-color var(--transition), transform var(--transition);
+  }
+  .prop-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .prop-card.add-card {
+    border-style: dashed; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 6px;
+    color: var(--text3); cursor: pointer;
+  }
+  .prop-card.add-card:hover { color: var(--accent); border-color: var(--accent); transform: none; }
+  .pc-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 8px; }
+  .pc-name { font-size: 14px; font-weight: 600; }
+  .pc-loc  { font-size: 11px; color: var(--text3); margin-top: 1px; }
+  .pc-dot  { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; margin-top: 3px; }
+  .pc-chips{ display: flex; gap: 5px; margin-top: 10px; flex-wrap: wrap; }
+
+  /* ── DOC GRID ── */
+  .doc-section-title {
+    display: flex; align-items: center; gap: 7px;
+    font-size: 11px; font-weight: 600; color: var(--text3);
+    text-transform: uppercase; letter-spacing: .07em;
+    margin-bottom: 10px; margin-top: 20px;
+  }
+  .doc-section-title:first-child { margin-top: 0; }
+  .doc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 10px; margin-bottom: 4px; }
+  .doc-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 12px 14px;
+    cursor: pointer; box-shadow: var(--shadow);
+    transition: border-color var(--transition), transform var(--transition);
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .doc-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .dc-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 4px; }
+  .type-badge { font-size: 10px; padding: 2px 7px; border-radius: 99px; font-weight: 600; }
+  .tb-pdf { background: #FDECEA; color: #C0392B; }
+  .tb-doc { background: var(--accent-l); color: var(--accent); }
+  .tb-img { background: #E8F5EE; color: var(--green); }
+  .tb-xls { background: #E3F5EC; color: #1E7E4B; }
+  .dc-menu { font-size: 14px; color: var(--text3); cursor: pointer; padding: 2px 4px; border-radius: 4px; }
+  .dc-menu:hover { color: var(--text); background: var(--surface2); }
+  .dc-name { font-size: 13px; font-weight: 500; line-height: 1.35; }
+  .dc-meta { font-size: 11px; color: var(--text3); }
+  .dc-exp  { font-size: 10px; margin-top: 4px; display: inline-block; padding: 2px 7px; border-radius: 99px; font-weight: 600; }
+  .dc-actions { display: flex; gap: 5px; margin-top: 8px; }
+  .dc-btn {
+    font-size: 10px; padding: 3px 8px;
+    border: 1px solid var(--border); border-radius: var(--radius-sm);
+    cursor: pointer; background: transparent; color: var(--text2);
+    display: flex; align-items: center; gap: 3px; font-family: var(--font);
+    transition: all var(--transition);
+  }
+  .dc-btn:hover { background: var(--surface2); color: var(--text); }
+
+  /* ── SEARCH RESULTS ── */
+  .sr-list { display: flex; flex-direction: column; gap: 8px; }
+  .sr-item {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 11px 14px;
+    display: flex; align-items: center; gap: 10px;
+    cursor: pointer; box-shadow: var(--shadow);
+    transition: border-color var(--transition);
+  }
+  .sr-item:hover { border-color: var(--accent); }
+  .sr-name { font-size: 13px; font-weight: 500; }
+  .sr-path { font-size: 11px; color: var(--text3); margin-top: 1px; }
+
+  /* ── TIMELINE ── */
+  .tl-month { margin-bottom: 20px; }
+  .tl-month-label {
+    font-family: var(--font-d); font-size: 16px; color: var(--text);
+    margin-bottom: 10px; padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  .tl-items { display: flex; flex-direction: column; gap: 6px; }
+  .tl-item {
+    display: flex; align-items: center; gap: 10px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius-sm); padding: 9px 13px;
+    box-shadow: var(--shadow);
+  }
+  .tl-date { font-size: 12px; font-weight: 500; color: var(--text2); width: 76px; flex-shrink: 0; }
+  .tl-dot  { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .tl-body { flex: 1; min-width: 0; }
+  .tl-name { font-size: 13px; font-weight: 500; }
+  .tl-prop { font-size: 11px; color: var(--text3); }
+  .tl-edit { font-size: 13px; color: var(--text3); cursor: pointer; padding: 3px; border-radius: 4px; }
+  .tl-edit:hover { color: var(--accent); background: var(--accent-l); }
+
+  /* ── EMPTY STATE ── */
+  .empty {
+    text-align: center; padding: 48px 24px;
+    color: var(--text3); font-size: 13px;
+  }
+  .empty i { font-size: 36px; display: block; margin-bottom: 12px; }
+  .empty p { margin-bottom: 16px; }
+
+  /* ── MODAL ── */
+  .modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(26,23,20,.45);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 1000;
+    animation: fadeIn .15s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  .modal {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); width: 440px; max-width: 96vw;
+    max-height: 90vh; overflow-y: auto;
+    box-shadow: 0 8px 32px rgba(0,0,0,.18);
+    animation: slideUp .18s ease;
+  }
+  @keyframes slideUp { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .modal-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 20px; border-bottom: 1px solid var(--border);
+  }
+  .modal-title { font-family: var(--font-d); font-size: 17px; }
+  .modal-close { font-size: 18px; cursor: pointer; color: var(--text3); padding: 2px; border-radius: 4px; }
+  .modal-close:hover { color: var(--text); background: var(--surface2); }
+  .modal-body { padding: 20px; }
+  .modal-footer {
+    display: flex; gap: 8px; justify-content: flex-end;
+    padding: 14px 20px; border-top: 1px solid var(--border);
+  }
+  .field-group { margin-bottom: 14px; }
+  .field-label { font-size: 11px; font-weight: 600; color: var(--text2); display: block; margin-bottom: 5px; text-transform: uppercase; letter-spacing: .04em; }
+  .field-label.accent { color: var(--red); }
+  .field-input, .field-select, .field-textarea {
+    width: 100%; padding: 8px 11px; font-size: 13px; font-family: var(--font);
+    border: 1px solid var(--border2); border-radius: var(--radius-sm);
+    background: var(--surface); color: var(--text); outline: none;
+    transition: border-color var(--transition);
+  }
+  .field-input:focus, .field-select:focus, .field-textarea:focus { border-color: var(--accent); }
+  .field-textarea { resize: vertical; min-height: 60px; }
+  .field-note { font-size: 10px; color: var(--text3); margin-top: 3px; }
+
+  /* ── NOTIFICACIÓN TOAST ── */
+  .toast {
+    position: fixed; bottom: 24px; right: 24px;
+    background: var(--text); color: #fff;
+    padding: 10px 16px; border-radius: var(--radius-sm);
+    font-size: 13px; font-weight: 500;
+    box-shadow: 0 4px 16px rgba(0,0,0,.2);
+    z-index: 2000;
+    animation: toastIn .2s ease;
+    display: flex; align-items: center; gap: 8px;
+  }
+  @keyframes toastIn { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+  /* ── DRIVE CONNECT BAR ── */
+  .drive-bar {
+    padding: 8px 12px;
+    border-top: 1px solid var(--border);
+    display: flex; align-items: center; gap: 8px;
+    font-size: 11px;
+  }
+  .drive-bar .drive-dot {
+    width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0;
+    background: var(--border2);
+  }
+  .drive-bar.connected .drive-dot { background: var(--green); }
+  .drive-bar-text { flex: 1; color: var(--text3); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .drive-bar.connected .drive-bar-text { color: var(--green); }
+  .drive-connect-btn {
+    font-size: 11px; font-family: var(--font); font-weight: 500;
+    padding: 4px 9px; border-radius: var(--radius-sm);
+    border: 1px solid var(--border2); cursor: pointer;
+    background: var(--surface); color: var(--text2);
+    transition: all var(--transition); white-space: nowrap; flex-shrink: 0;
+  }
+  .drive-connect-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .drive-connect-btn.disconnect { border-color: var(--red-l); color: var(--red); }
+  .drive-connect-btn.disconnect:hover { background: var(--red-l); }
+
+  /* ── SPINNER ── */
+  .spinner {
+    display: inline-block; width: 14px; height: 14px;
+    border: 2px solid rgba(255,255,255,.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin .6s linear infinite; flex-shrink: 0;
+  }
+  .spinner.dark { border-color: rgba(45,95,166,.2); border-top-color: var(--accent); }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="sidebar-logo">
+      <div class="sidebar-logo-icon"><i class="fa-solid fa-building"></i></div>
+      <div>
+        <div class="sidebar-logo-text">Bienes Raíces</div>
+        <div class="sidebar-logo-sub">Gestión Documental</div>
+      </div>
+    </div>
+    <div class="sidebar-search">
+      <i class="fa-solid fa-magnifying-glass ico"></i>
+      <input type="text" id="sidebarSearch" placeholder="Filtrar propiedades..." oninput="filterTree(this.value)" />
+    </div>
+    <div class="nav-section">
+      <div class="nav-label">Panel</div>
+      <div class="nav-item active" id="nav-dashboard" onclick="goView('dashboard')">
+        <i class="fa-solid fa-chart-pie"></i> Resumen
+        <span class="nav-badge badge-red" id="nb-urgent" style="display:none">0</span>
+      </div>
+      <div class="nav-item" id="nav-timeline" onclick="goView('timeline')">
+        <i class="fa-regular fa-calendar-days"></i> Calendario
+      </div>
+    </div>
+    <div class="nav-section">
+      <div class="nav-label">Propiedades</div>
+    </div>
+    <div class="prop-tree" id="propTree"></div>
+    <button class="add-prop-btn" onclick="openModal('add-prop')">
+      <i class="fa-solid fa-plus"></i> Nueva propiedad
+    </button>
+    <!-- BACKUP BAR -->
+    <div style="display:flex;gap:6px;padding:0 12px 8px">
+      <button onclick="exportData()" title="Descargar respaldo de todos los datos" style="flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:6px;font-size:11px;font-family:var(--font);font-weight:500;border:1px solid var(--border);border-radius:var(--radius-sm);cursor:pointer;background:var(--surface);color:var(--text2)">
+        <i class="fa-solid fa-download"></i> Respaldar
+      </button>
+      <button onclick="document.getElementById('importFile').click()" title="Restaurar desde un respaldo" style="flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:6px;font-size:11px;font-family:var(--font);font-weight:500;border:1px solid var(--border);border-radius:var(--radius-sm);cursor:pointer;background:var(--surface);color:var(--text2)">
+        <i class="fa-solid fa-upload"></i> Restaurar
+      </button>
+      <input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(this)" />
+    </div>
+    <!-- DRIVE STATUS BAR -->
+    <div class="drive-bar" id="driveBar">
+      <span class="drive-dot"></span>
+      <span class="drive-bar-text" id="driveBarText">Sin conectar a Drive</span>
+      <button class="drive-connect-btn" id="driveConnectBtn" onclick="driveAuth()">
+        <i class="fa-brands fa-google-drive"></i> Conectar
+      </button>
+    </div>
+    <!-- SYNC STATUS -->
+    <div id="syncBar" style="display:none;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px 10px">
+      <span id="syncStatus" style="display:none;align-items:center;gap:5px;font-size:11px"></span>
+      <button onclick="syncPullFromDrive()" title="Recargar datos desde Drive" style="display:flex;align-items:center;gap:5px;font-size:11px;font-family:var(--font);font-weight:500;padding:4px 9px;border:1px solid var(--border);border-radius:var(--radius-sm);cursor:pointer;background:var(--surface);color:var(--text2)">
+        <i class="fa-solid fa-arrows-rotate"></i> Recargar
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-row1">
+        <div class="breadcrumb" id="breadcrumb"></div>
+        <div class="topbar-search">
+          <i class="fa-solid fa-magnifying-glass si"></i>
+          <input type="text" id="globalSearch" placeholder="Buscar documentos en todas las propiedades..." oninput="doSearch(this.value)" />
+        </div>
+      </div>
+      <div class="topbar-row2" id="topbarRow2">
+        <div class="topbar-row2-left" id="topActionsLeft"></div>
+        <div class="topbar-row2-right" id="topActions"></div>
+      </div>
+    </div>
+    <div class="content" id="mainContent"></div>
+  </div>
+</div>
+
+<!-- MODAL CONTAINER -->
+<div id="modalContainer"></div>
+
+<script>
+// ════════════════════════════════════════════
+// DATOS Y CONSTANTES
+// ════════════════════════════════════════════
+const CATS = [
+  { id:'escrituras', label:'Escrituras y Títulos',       icon:'fa-file-contract' },
+  { id:'predial',    label:'Predial',                    icon:'fa-receipt' },
+  { id:'agua',       label:'Servicios — Agua',           icon:'fa-droplet' },
+  { id:'luz',        label:'Servicios — Luz / CFE',      icon:'fa-bolt' },
+  { id:'gas',        label:'Servicios — Gas',            icon:'fa-fire' },
+  { id:'adeudos',    label:'Adeudos e Hipotecas',        icon:'fa-credit-card' },
+  { id:'contratos',  label:'Contratos y Arrendamientos', icon:'fa-handshake' },
+  { id:'seguros',    label:'Seguros',                    icon:'fa-shield-halved' },
+  { id:'permisos',   label:'Permisos y Licencias',       icon:'fa-stamp' },
+  { id:'otros',      label:'Otros',                      icon:'fa-folder' },
+];
+
+const PROP_TYPES = [
+  { id:'casa',     label:'Casa habitación',  icon:'fa-house',      color:'#2D7A4F', bg:'#E8F5EE' },
+  { id:'local',    label:'Local comercial',  icon:'fa-store',      color:'#B7690A', bg:'#FDF3E3' },
+  { id:'terreno',  label:'Terreno',          icon:'fa-mountain',   color:'#6B5F2E', bg:'#F5F0E3' },
+  { id:'otro',     label:'Otro',             icon:'fa-building',   color:'#185FA5', bg:'#EBF0FA' },
+];
+
+function propTypeInfo(typeId) {
+  return PROP_TYPES.find(t => t.id === typeId) || PROP_TYPES[3];
+}
+
+const MONTH_NAMES = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+
+const SAMPLE_DATA = [
+  { id:'p1', name:'Casa Centro', location:'Uruapan, Mich.', type:'casa', owner:'Juan Pérez López', coowners:'', driveUrl:'', docs:[
+    { id:'d1', cat:'escrituras', name:'Escritura Pública No. 1247', type:'pdf', date:'2018-03-15', expires:'', url:'', notes:'Notaría 12' },
+    { id:'d2', cat:'predial', name:'Predial 2025 — 1er Bimestre', type:'pdf', date:'2025-02-01', expires:'2025-12-31', url:'', notes:'' },
+    { id:'d3', cat:'luz', name:'CFE Enero 2025', type:'pdf', date:'2025-01-20', expires:'2025-06-30', url:'', notes:'' },
+    { id:'d4', cat:'seguros', name:'Póliza Hogar AXA', type:'pdf', date:'2025-01-01', expires:'2025-11-30', url:'', notes:'AXA' },
+  ]},
+  { id:'p2', name:'Casa Uruapan', location:'Uruapan, Mich.', type:'casa', owner:'Juan Pérez López', coowners:'María García Torres', driveUrl:'', docs:[
+    { id:'d5', cat:'escrituras', name:'Escritura Pública No. 889', type:'pdf', date:'2015-07-22', expires:'', url:'', notes:'Notaría 5' },
+    { id:'d6', cat:'adeudos', name:'Hipoteca BBVA — Edo. de Cuenta', type:'doc', date:'2025-05-01', expires:'2025-05-28', url:'', notes:'' },
+    { id:'d7', cat:'contratos', name:'Contrato Arrendamiento', type:'doc', date:'2023-06-01', expires:'2025-06-01', url:'', notes:'Inquilino: J. García' },
+  ]},
+  { id:'p3', name:'Terreno 1', location:'Morelia, Mich.', type:'terreno', owner:'Juan Pérez López', coowners:'', driveUrl:'', docs:[
+    { id:'d8', cat:'escrituras', name:'Escritura Pública No. 2210', type:'pdf', date:'2020-03-10', expires:'', url:'', notes:'' },
+    { id:'d9', cat:'permisos', name:'Permiso de Uso de Suelo', type:'pdf', date:'2021-01-10', expires:'2025-08-15', url:'', notes:'' },
+  ]},
+  { id:'p4', name:'Terreno 2', location:'Pátzcuaro, Mich.', type:'terreno', owner:'', coowners:'', driveUrl:'', docs:[] },
+];
+
+// ════════════════════════════════════════════
+// ESTADO
+// ════════════════════════════════════════════
+const TODAY = new Date(); TODAY.setHours(0,0,0,0);
+let state = {
+  props: [],
+  view: 'dashboard',
+  selProp: null,
+  selCat: null,
+};
+
+// ════════════════════════════════════════════
+// PERSISTENCIA localStorage
+// ════════════════════════════════════════════
+function saveData(skipSync) {
+  try { localStorage.setItem('br_props', JSON.stringify(state.props)); }
+  catch(e) {
+    console.error('Error al guardar:', e);
+    toast('⚠ No se pudieron guardar los cambios — exporta un respaldo', 'red');
+  }
+  // Sincronizar a Drive (salvo en la carga inicial desde Drive)
+  if (!skipSync) syncPushToDrive();
+}
+function loadData() {
+  try {
+    const raw = localStorage.getItem('br_props');
+    state.props = raw ? JSON.parse(raw) : JSON.parse(JSON.stringify(SAMPLE_DATA));
+  } catch(e) {
+    state.props = JSON.parse(JSON.stringify(SAMPLE_DATA));
+  }
+  // Sanitizar datos guardados con versiones anteriores
+  state.props.forEach(p => {
+    p.name = clean(p.name); p.location = clean(p.location);
+    p.owner = clean(p.owner); p.coowners = clean(p.coowners);
+    (p.docs||[]).forEach(d => { d.name = clean(d.name); d.notes = clean(d.notes); });
+  });
+  render();
+}
+
+// ════════════════════════════════════════════
+// HELPERS
+// ════════════════════════════════════════════
+function cat(id)    { return CATS.find(c => c.id === id) || { label: id, icon:'fa-file' }; }
+function daysUntil(d) {
+  if (!d) return null;
+  const dt = new Date(d + 'T00:00:00'); dt.setHours(0,0,0,0);
+  return Math.round((dt - TODAY) / 86400000);
+}
+function urgency(days) {
+  if (days === null) return 'none';
+  if (days < 0 || days <= 30) return 'urgent';
+  if (days <= 90) return 'warning';
+  return 'ok';
+}
+function chipCls(u) { return { urgent:'chip-red', warning:'chip-amber', ok:'chip-green', none:'chip-gray' }[u] || 'chip-gray'; }
+function daysLabel(days) {
+  if (days === null) return 'Sin fecha';
+  if (days < 0) return `Venció hace ${Math.abs(days)} día${Math.abs(days)!==1?'s':''}`;
+  if (days === 0) return 'Vence hoy';
+  return `Vence en ${days} día${days!==1?'s':''}`;
+}
+function typeBadge(t) {
+  const m = { pdf:'tb-pdf', doc:'tb-doc', img:'tb-img', xls:'tb-xls' };
+  return `<span class="type-badge ${m[t]||'tb-doc'}">${(t||'DOC').toUpperCase()}</span>`;
+}
+function propUrgency(p) {
+  let w = 'none';
+  p.docs.forEach(d => {
+    const u = urgency(daysUntil(d.expires));
+    if (u === 'urgent') w = 'urgent';
+    else if (u === 'warning' && w !== 'urgent') w = 'warning';
+    else if (u === 'ok' && w === 'none') w = 'ok';
+  });
+  return w;
+}
+function allAlerts() {
+  const items = [];
+  state.props.forEach(p => p.docs.forEach(d => {
+    if (!d.expires) return;
+    const days = daysUntil(d.expires);
+    const u = urgency(days);
+    if (u !== 'none') items.push({ prop:p, doc:d, days, u });
+  }));
+  return items.sort((a,b) => a.days - b.days);
+}
+function uid() { return '_' + Math.random().toString(36).slice(2,9); }
+function toast(msg, color) {
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.innerHTML = `<i class="fa-solid fa-circle-check"></i> ${msg}`;
+  if (color === 'red') el.style.background = 'var(--red)';
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 2800);
+}
+
+// ════════════════════════════════════════════
+// RENDER SIDEBAR
+// ════════════════════════════════════════════
+function renderTree(filter='') {
+  const tree = document.getElementById('propTree');
+  const props = state.props.filter(p => !filter || p.name.toLowerCase().includes(filter.toLowerCase()));
+
+  tree.innerHTML = props.map(p => {
+    const open = state.selProp === p.id;
+    const pu = propUrgency(p);
+    const dotCls = pu === 'urgent' ? 'red' : pu === 'warning' ? 'amber' : 'none';
+    const catsWithDocs = CATS.filter(c => p.docs.some(d => d.cat === c.id));
+    return `<div>
+      <div class="prop-header ${open ? 'active' : ''}" onclick="selProp('${p.id}')">
+        <span class="prop-chevron ${open ? 'open' : ''}"><i class="fa-solid fa-chevron-right" style="font-size:9px"></i></span>
+        <i class="fa-solid fa-building prop-icon"></i>
+        <span class="prop-name">${p.name}</span>
+        <span class="prop-count">${p.docs.length}</span>
+        <span class="alert-dot ${dotCls}"></span>
+        <span class="prop-edit-btn" onclick="event.stopPropagation();openModal('edit-prop','${p.id}')" title="Editar propiedad"><i class="fa-solid fa-pen"></i></span>
+      </div>
+      ${open ? `<div>
+        <div class="prop-actions-bar">
+          <span class="prop-action-link edit" onclick="openModal('edit-prop','${p.id}')"><i class="fa-solid fa-pen"></i> Editar</span>
+          <span class="prop-action-link del" onclick="deleteProp('${p.id}')"><i class="fa-solid fa-trash"></i> Eliminar</span>
+        </div>
+        ${catsWithDocs.map(c => `
+        <div class="cat-row ${state.selCat===c.id?'active':''}" onclick="selCat('${p.id}','${c.id}')">
+          <i class="fa-solid ${c.icon}"></i>
+          <span>${c.label}</span>
+          <span class="cat-count">${p.docs.filter(d=>d.cat===c.id).length}</span>
+        </div>`).join('')}
+        <div class="cat-row ${state.selCat==='__all'?'active':''}" onclick="selCat('${p.id}','__all')" style="color:var(--text3)">
+          <i class="fa-solid fa-list"></i><span>Todos</span>
+          <span class="cat-count">${p.docs.length}</span>
+        </div>
+      </div>` : ''}
+    </div>`;
+  }).join('');
+
+  // highlight nav
+  ['nav-dashboard','nav-timeline'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.classList.remove('active');
+  });
+  if (state.view === 'dashboard') document.getElementById('nav-dashboard')?.classList.add('active');
+  if (state.view === 'timeline')  document.getElementById('nav-timeline')?.classList.add('active');
+
+  // badge
+  const n = allAlerts().filter(a => a.u === 'urgent').length;
+  const nb = document.getElementById('nb-urgent');
+  if (nb) { nb.style.display = n > 0 ? '' : 'none'; nb.textContent = n; }
+}
+
+function filterTree(v) { renderTree(v); }
+
+// ════════════════════════════════════════════
+// RENDER BREADCRUMB
+// ════════════════════════════════════════════
+function setBreadcrumb(parts) {
+  document.getElementById('breadcrumb').innerHTML = parts.map((p,i) =>
+    i === parts.length - 1
+      ? `<span class="bc-active">${p.label}</span>`
+      : `<span class="bc-link" onclick="${p.fn||''}">${p.label}</span><span class="bc-sep"> › </span>`
+  ).join('');
+}
+
+// ════════════════════════════════════════════
+// VISTAS
+// ════════════════════════════════════════════
+function renderDashboard() {
+  const alerts = allAlerts();
+  const urgent  = alerts.filter(a => a.u === 'urgent');
+  const warning = alerts.filter(a => a.u === 'warning');
+  const total   = state.props.reduce((s,p) => s + p.docs.length, 0);
+  setBreadcrumb([{ label: 'Resumen' }]);
+  document.getElementById('topActions').innerHTML = '';
+  document.getElementById('topActionsLeft').innerHTML = '';
+  document.getElementById('topbarRow2').style.display = 'none';
+
+  document.getElementById('mainContent').innerHTML = `
+    <div class="metrics-row">
+      <div class="metric-card"><div class="metric-label">Propiedades</div><div class="metric-val">${state.props.length}</div></div>
+      <div class="metric-card"><div class="metric-label">Documentos</div><div class="metric-val">${total}</div></div>
+      <div class="metric-card"><div class="metric-label">Urgentes / Vencidos</div><div class="metric-val red">${urgent.length}</div></div>
+      <div class="metric-card"><div class="metric-label">Próx. 90 días</div><div class="metric-val amber">${warning.length}</div></div>
+    </div>
+
+    ${urgent.length ? `
+    <div class="sec-title" style="color:var(--red)"><i class="fa-solid fa-triangle-exclamation"></i>Urgentes / Vencidos — ${urgent.length}</div>
+    <div class="alert-list">${urgent.map(alertRow).join('')}</div>` : ''}
+
+    ${warning.length ? `
+    <div class="sec-title" style="color:var(--amber)"><i class="fa-regular fa-clock"></i>Próximos a vencer (90 días) — ${warning.length}</div>
+    <div class="alert-list">${warning.map(alertRow).join('')}</div>` : ''}
+
+    ${!urgent.length && !warning.length ? `
+    <div class="alert-list"><div class="alert-card ok">
+      <i class="fa-solid fa-circle-check alert-ico ok"></i>
+      <div class="alert-body"><div class="alert-name">Todo al corriente</div><div class="alert-path">No hay documentos próximos a vencer</div></div>
+    </div></div>` : ''}
+
+    <div class="sec-title" style="margin-top:8px"><i class="fa-solid fa-building"></i>Propiedades</div>
+    <div class="prop-grid">
+      ${state.props.map(p => {
+        const pu = propUrgency(p);
+        const dotColor = pu==='urgent'?'var(--red)':pu==='warning'?'var(--amber)':'var(--green)';
+        const palerts = allAlerts().filter(a => a.prop.id === p.id);
+        const pt = propTypeInfo(p.type);
+        return `<div class="prop-card" onclick="selProp('${p.id}')">
+          <div class="pc-top">
+            <div>
+              <div class="pc-name">${p.name}</div>
+              ${p.location ? `<div class="pc-loc"><i class="fa-solid fa-location-dot" style="font-size:10px"></i> ${p.location}</div>` : ''}
+            </div>
+            ${p.docs.length ? `<span class="pc-dot" style="background:${dotColor}"></span>` : ''}
+          </div>
+          <div class="pc-chips" style="margin-top:8px">
+            <span class="chip" style="background:${pt.bg};color:${pt.color}"><i class="fa-solid ${pt.icon}"></i> ${pt.label}</span>
+          </div>
+          ${p.owner ? `<div style="font-size:11px;color:var(--text3);margin-top:6px;display:flex;align-items:center;gap:5px"><i class="fa-solid fa-user" style="font-size:10px"></i>${p.owner}</div>` : ''}
+          ${p.coowners ? `<div style="font-size:11px;color:var(--text3);margin-top:2px;display:flex;align-items:center;gap:5px"><i class="fa-solid fa-user-group" style="font-size:10px"></i>${p.coowners}</div>` : ''}
+          <div class="pc-chips" style="margin-top:8px">
+            <span class="chip chip-blue">${p.docs.length} docs</span>
+            ${palerts.filter(a=>a.u==='urgent').length ? `<span class="chip chip-red">${palerts.filter(a=>a.u==='urgent').length} urgente${palerts.filter(a=>a.u==='urgent').length>1?'s':''}</span>` : ''}
+            ${palerts.filter(a=>a.u==='warning').length ? `<span class="chip chip-amber">${palerts.filter(a=>a.u==='warning').length} por vencer</span>` : ''}
+          </div>
+        </div>`;
+      }).join('')}
+      <div class="prop-card add-card" onclick="openModal('add-prop')">
+        <i class="fa-solid fa-plus" style="font-size:20px"></i>
+        <span style="font-size:12px">Agregar propiedad</span>
+      </div>
+    </div>`;
+}
+
+function alertRow(a) {
+  const icon = a.u === 'urgent' ? 'fa-triangle-exclamation' : 'fa-clock';
+  const openBtn = a.doc.url ? `<span class="alert-action" onclick="window.open('${a.doc.url}','_blank')" title="Abrir en Drive"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>` : '';
+  return `<div class="alert-card ${a.u}">
+    <i class="fa-solid ${icon} alert-ico ${a.u}"></i>
+    <div class="alert-body">
+      <div class="alert-name">${a.doc.name}</div>
+      <div class="alert-path">${a.prop.name} › ${cat(a.doc.cat).label}</div>
+    </div>
+    <span class="chip ${chipCls(a.u)}">${daysLabel(a.days)}</span>
+    ${openBtn}
+    <span class="alert-action" onclick="openModal('edit-doc','${a.prop.id}','${a.doc.id}')" title="Editar"><i class="fa-solid fa-pen"></i></span>
+  </div>`;
+}
+
+function renderTimeline() {
+  setBreadcrumb([{ label:'Resumen', fn:"goView('dashboard')" }, { label:'Calendario de vencimientos' }]);
+  document.getElementById('topActions').innerHTML = '';
+  document.getElementById('topActionsLeft').innerHTML = '';
+  document.getElementById('topbarRow2').style.display = 'none';
+  const items = [];
+  state.props.forEach(p => p.docs.forEach(d => {
+    if (!d.expires) return;
+    items.push({ prop:p, doc:d, days:daysUntil(d.expires), u:urgency(daysUntil(d.expires)), expires:d.expires });
+  }));
+  items.sort((a,b) => a.days - b.days);
+  const byMonth = {};
+  items.forEach(it => { const mo = it.expires.slice(0,7); (byMonth[mo]||(byMonth[mo]=[])).push(it); });
+  const html = Object.entries(byMonth).map(([mo, its]) => {
+    const [y,m] = mo.split('-');
+    const dotClr = (u) => u==='urgent'?'var(--red)':u==='warning'?'var(--amber)':'var(--green)';
+    return `<div class="tl-month">
+      <div class="tl-month-label">${MONTH_NAMES[+m-1]} ${y}</div>
+      <div class="tl-items">${its.map(it => {
+        const d = new Date(it.expires + 'T00:00:00');
+        return `<div class="tl-item">
+          <span class="tl-date">${d.getDate().toString().padStart(2,'0')} ${MONTH_NAMES[d.getMonth()].slice(0,3)}</span>
+          <span class="tl-dot" style="background:${dotClr(it.u)}"></span>
+          <div class="tl-body"><div class="tl-name">${it.doc.name}</div><div class="tl-prop">${it.prop.name} › ${cat(it.doc.cat).label}</div></div>
+          <span class="chip ${chipCls(it.u)}">${daysLabel(it.days)}</span>
+          <span class="tl-edit" onclick="openModal('edit-doc','${it.prop.id}','${it.doc.id}')"><i class="fa-solid fa-pen"></i></span>
+        </div>`;
+      }).join('')}</div>
+    </div>`;
+  }).join('');
+  document.getElementById('mainContent').innerHTML = html ||
+    `<div class="empty"><i class="fa-regular fa-calendar"></i><p>Ningún documento tiene fecha de vencimiento registrada.</p></div>`;
+}
+
+function renderProp(pid) {
+  const p = state.props.find(x => x.id === pid);
+  if (!p) return;
+  const cid  = state.selCat;
+  const docs = (cid && cid !== '__all') ? p.docs.filter(d => d.cat === cid) : p.docs;
+  const catLbl = (cid && cid !== '__all') ? cat(cid).label : 'Todos los documentos';
+  const parts  = [{ label:'Inicio', fn:"goView('dashboard')" }, { label:p.name, fn:`selPropOnly('${p.id}')` }];
+  if (cid && cid !== '__all') parts.push({ label: catLbl });
+  setBreadcrumb(parts);
+
+  document.getElementById('topbarRow2').style.display = '';
+  document.getElementById('topActionsLeft').innerHTML = `
+    <span style="font-size:12px;color:var(--text3)">
+      <i class="fa-solid fa-file-lines" style="margin-right:4px"></i>
+      ${p.docs.length} documento${p.docs.length!==1?'s':''} en
+      <b style="font-weight:500;color:var(--text2)">${[...new Set(p.docs.map(d=>d.cat))].length} categoría${[...new Set(p.docs.map(d=>d.cat))].length!==1?'s':''}</b>
+    </span>`;
+  document.getElementById('topActions').innerHTML = `
+    ${p.driveUrl ? `<a href="${p.driveUrl}" target="_blank" style="text-decoration:none"><button class="btn"><i class="fa-brands fa-google-drive"></i> Abrir Drive</button></a>` : ''}
+    <button class="btn" onclick="openModal('edit-prop','${p.id}')"><i class="fa-solid fa-pen"></i> Editar propiedad</button>
+    <button class="btn primary" onclick="openModal('add-doc','${p.id}')"><i class="fa-solid fa-plus"></i> Agregar documento</button>`;
+
+  const pt           = propTypeInfo(p.type);
+  const coownerList  = (p.coowners||'').split(',').map(s=>s.trim()).filter(Boolean);
+  const propAlerts   = allAlerts().filter(a => a.prop.id === p.id);
+  const pu           = propUrgency(p);
+  const dotColor     = pu==='urgent'?'var(--red)':pu==='warning'?'var(--amber)':pu==='ok'?'var(--green)':'var(--border2)';
+  const alertLabel   = pu==='urgent'
+    ? `<span style="color:var(--red);font-weight:500">${propAlerts.filter(a=>a.u==='urgent').length} urgente${propAlerts.filter(a=>a.u==='urgent').length!==1?'s':''}</span>`
+    : pu==='warning'
+      ? `<span style="color:var(--amber);font-weight:500">${propAlerts.filter(a=>a.u==='warning').length} por vencer</span>`
+      : pu==='ok' ? `<span style="color:var(--green);font-weight:500">Al corriente</span>`
+      : `<span style="color:var(--text3)">Sin vencimientos</span>`;
+
+  // ── Tarjeta principal de la propiedad ──────────────────────────
+  const infoCard = `
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 26px;margin-bottom:24px;box-shadow:var(--shadow)">
+
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px">
+        <div style="display:flex;align-items:center;gap:14px;flex:1;min-width:0">
+          <div style="width:52px;height:52px;border-radius:14px;background:${pt.bg};display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <i class="fa-solid ${pt.icon}" style="font-size:22px;color:${pt.color}"></i>
+          </div>
+          <div style="min-width:0">
+            <div style="font-family:var(--font-d);font-size:24px;line-height:1.15;margin-bottom:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.name}</div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:${pt.bg};color:${pt.color};padding:3px 10px;border-radius:99px;font-size:11px;font-weight:600">${pt.label}</span>
+              ${p.location ? `<span style="font-size:12px;color:var(--text3)"><i class="fa-solid fa-location-dot" style="font-size:10px"></i> ${p.location}</span>` : ''}
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;padding:6px 12px;background:var(--surface2);border-radius:var(--radius-sm);border:1px solid var(--border)">
+          <span style="width:8px;height:8px;border-radius:50%;background:${dotColor};flex-shrink:0"></span>
+          ${alertLabel}
+        </div>
+      </div>
+
+      ${(p.owner || coownerList.length) ? `
+      <div style="padding-top:16px;border-top:1px solid var(--border);display:flex;gap:32px;flex-wrap:wrap">
+        ${p.owner ? `
+        <div>
+          <div style="font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Propietario</div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--accent-l);display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid rgba(45,95,166,.15)">
+              <i class="fa-solid fa-user" style="font-size:13px;color:var(--accent)"></i>
+            </div>
+            <span style="font-size:14px;font-weight:500">${p.owner}</span>
+          </div>
+        </div>` : ''}
+        ${coownerList.length ? `
+        <div>
+          <div style="font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Co-propietario${coownerList.length>1?'s':''}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:7px">
+            ${coownerList.map(co=>`
+            <div style="display:flex;align-items:center;gap:7px;background:var(--surface2);padding:4px 12px 4px 7px;border-radius:99px;border:1px solid var(--border)">
+              <div style="width:24px;height:24px;border-radius:50%;background:var(--accent-l);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+                <i class="fa-solid fa-user" style="font-size:10px;color:var(--accent)"></i>
+              </div>
+              <span style="font-size:13px">${co}</span>
+            </div>`).join('')}
+          </div>
+        </div>` : ''}
+      </div>` : ''}
+
+      <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--border);display:flex;gap:12px;flex-wrap:wrap">
+        <div style="padding:10px 18px;background:var(--surface2);border-radius:var(--radius-sm);text-align:center;min-width:80px">
+          <div style="font-family:var(--font-d);font-size:22px;color:var(--accent)">${p.docs.length}</div>
+          <div style="font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-top:2px">Documentos</div>
+        </div>
+        <div style="padding:10px 18px;background:var(--surface2);border-radius:var(--radius-sm);text-align:center;min-width:80px">
+          <div style="font-family:var(--font-d);font-size:22px;color:var(--text)">${[...new Set(p.docs.map(d=>d.cat))].length}</div>
+          <div style="font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-top:2px">Categorías</div>
+        </div>
+        ${propAlerts.filter(a=>a.u==='urgent').length ? `
+        <div style="padding:10px 18px;background:var(--red-l);border-radius:var(--radius-sm);text-align:center;min-width:80px">
+          <div style="font-family:var(--font-d);font-size:22px;color:var(--red)">${propAlerts.filter(a=>a.u==='urgent').length}</div>
+          <div style="font-size:10px;color:var(--red);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;opacity:.8">Urgentes</div>
+        </div>` : ''}
+        ${propAlerts.filter(a=>a.u==='warning').length ? `
+        <div style="padding:10px 18px;background:var(--amber-l);border-radius:var(--radius-sm);text-align:center;min-width:80px">
+          <div style="font-family:var(--font-d);font-size:22px;color:var(--amber)">${propAlerts.filter(a=>a.u==='warning').length}</div>
+          <div style="font-size:10px;color:var(--amber);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;opacity:.8">Por vencer</div>
+        </div>` : ''}
+      </div>
+    </div>`;
+
+  // ── Documentos agrupados ────────────────────────────────────────
+  const grouped = {};
+  if (cid && cid !== '__all') {
+    grouped[cid] = docs;
+  } else {
+    CATS.forEach(c => { const dd = docs.filter(d => d.cat === c.id); if (dd.length) grouped[c.id] = dd; });
+  }
+
+  const docCards = Object.entries(grouped).map(([catId, catDocs]) => `
+    <div class="doc-section-title">
+      <i class="fa-solid ${cat(catId).icon}"></i>${cat(catId).label}
+    </div>
+    <div class="doc-grid">${catDocs.map(d => {
+      const days = d.expires ? daysUntil(d.expires) : null;
+      const u = urgency(days);
+      const openBtn = d.url ? `<button class="dc-btn" onclick="window.open('${d.url}','_blank')"><i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir</button>` : '';
+      return `<div class="doc-card">
+        <div class="dc-top">${typeBadge(d.type)}<span class="dc-menu" onclick="openModal('edit-doc','${p.id}','${d.id}')"><i class="fa-solid fa-ellipsis"></i></span></div>
+        <div class="dc-name">${d.name}</div>
+        <div class="dc-meta">${d.date||''}${d.notes?` · ${d.notes}`:''}</div>
+        ${d.expires ? `<span class="dc-exp chip ${chipCls(u)}">${daysLabel(days)}</span>` : ''}
+        <div class="dc-actions">
+          ${openBtn}
+          <button class="dc-btn" onclick="openModal('edit-doc','${p.id}','${d.id}')"><i class="fa-solid fa-pen"></i> Editar</button>
+        </div>
+      </div>`;
+    }).join('')}</div>`).join('');
+
+  const emptyDocs = `
+    <div style="background:var(--surface);border:1.5px dashed var(--border2);border-radius:var(--radius);padding:48px 24px;text-align:center">
+      <i class="fa-regular fa-folder-open" style="font-size:40px;display:block;margin-bottom:14px;color:var(--border2)"></i>
+      <div style="font-size:15px;font-weight:500;margin-bottom:6px;color:var(--text2)">Sin documentos todavía</div>
+      <div style="font-size:13px;color:var(--text3);margin-bottom:20px">Agrega el primer documento para comenzar a organizar esta propiedad.</div>
+      <button class="btn primary" onclick="openModal('add-doc','${p.id}')"><i class="fa-solid fa-plus"></i> Agregar documento</button>
+    </div>`;
+
+  document.getElementById('mainContent').innerHTML = infoCard + (docCards || emptyDocs);
+}
+
+function doSearch(q) {
+  if (!q.trim()) { render(); return; }
+  const res = [];
+  state.props.forEach(p => p.docs.forEach(d => {
+    if (d.name.toLowerCase().includes(q.toLowerCase()) || (d.notes||'').toLowerCase().includes(q.toLowerCase()))
+      res.push({ prop:p, doc:d });
+  }));
+  setBreadcrumb([{ label:`Búsqueda: "${q}"` }]);
+  document.getElementById('topActions').innerHTML = '';
+  document.getElementById('topActionsLeft').innerHTML = '';
+  document.getElementById('topbarRow2').style.display = 'none';
+  if (!res.length) {
+    document.getElementById('mainContent').innerHTML = `<div class="empty"><i class="fa-solid fa-magnifying-glass"></i><p>Sin resultados para "<b>${q}</b>"</p></div>`;
+    return;
+  }
+  document.getElementById('mainContent').innerHTML = `
+    <div class="sec-title">${res.length} resultado${res.length!==1?'s':''}</div>
+    <div class="sr-list">${res.map(r => {
+      const days = r.doc.expires ? daysUntil(r.doc.expires) : null;
+      const u = urgency(days);
+      const openBtn = r.doc.url ? `<a href="${r.doc.url}" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square" style="color:var(--text3);font-size:13px"></i></a>` : '';
+      return `<div class="sr-item" onclick="${r.doc.url?`window.open('${r.doc.url}','_blank')`:`openModal('edit-doc','${r.prop.id}','${r.doc.id}')`}">
+        <i class="fa-solid ${cat(r.doc.cat).icon}" style="font-size:18px;color:var(--accent);flex-shrink:0"></i>
+        <div style="flex:1;min-width:0"><div class="sr-name">${r.doc.name}</div><div class="sr-path">${r.prop.name} › ${cat(r.doc.cat).label}</div></div>
+        ${r.doc.expires ? `<span class="chip ${chipCls(u)}">${daysLabel(days)}</span>` : ''}
+        ${typeBadge(r.doc.type)}
+        ${openBtn}
+      </div>`;
+    }).join('')}</div>`;
+}
+
+// ════════════════════════════════════════════
+// NAVEGACIÓN
+// ════════════════════════════════════════════
+function goView(v) {
+  state.view = v; state.selProp = null; state.selCat = null;
+  document.getElementById('globalSearch').value = '';
+  render();
+}
+function selProp(id) {
+  if (state.selProp === id && !state.selCat) {
+    state.selProp = null; state.view = 'dashboard';
+  } else {
+    state.selProp = id; state.selCat = null; state.view = 'prop';
+  }
+  document.getElementById('globalSearch').value = '';
+  render();
+}
+function selPropOnly(id) { state.selProp = id; state.selCat = null; state.view = 'prop'; render(); }
+function selCat(pid, cid) {
+  state.selProp = pid; state.selCat = cid; state.view = 'prop';
+  document.getElementById('globalSearch').value = '';
+  render();
+}
+function render() {
+  renderTree(document.getElementById('sidebarSearch').value);
+  const gs = document.getElementById('globalSearch');
+  if (gs && gs.value.trim()) { doSearch(gs.value); return; }
+  if (state.view === 'dashboard') renderDashboard();
+  else if (state.view === 'timeline') renderTimeline();
+  else if (state.view === 'prop' && state.selProp) renderProp(state.selProp);
+  else renderDashboard();
+}
+
+// ════════════════════════════════════════════
+// MODALES
+// ════════════════════════════════════════════
+function openModal(type, pid, did) {
+  closeModal();
+  let inner = '';
+  const p = pid ? state.props.find(x => x.id === pid) : null;
+  const d = (p && did) ? p.docs.find(x => x.id === did) : null;
+
+  if (type === 'add-prop') {
+    const driveStatus = driveToken
+      ? `<div style="background:var(--green-l);border:1px solid #b2dfc5;border-radius:var(--radius-sm);padding:8px 12px;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--green);margin-bottom:14px">
+           <i class="fa-solid fa-circle-check"></i>
+           <span>Drive conectado — se crearán las carpetas automáticamente en <b>JOMALE DOCUMENTOS</b></span>
+         </div>`
+      : `<div style="background:var(--amber-l);border:1px solid #e8cfa0;border-radius:var(--radius-sm);padding:8px 12px;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--amber);margin-bottom:14px">
+           <i class="fa-solid fa-triangle-exclamation"></i>
+           <span>Sin conexión a Drive. Puedes <b>conectar Drive</b> (barra inferior) o pegar el link manualmente.</span>
+         </div>`;
+    inner = `
+      <div class="modal-header"><span class="modal-title">Nueva propiedad</span><span class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span></div>
+      <div class="modal-body">
+        ${driveStatus}
+        <div class="field-group"><label class="field-label">Nombre *</label><input class="field-input" id="f1" placeholder="Ej. Casa Uruapan" /></div>
+        <div class="field-group"><label class="field-label">Tipo de uso</label>
+          <select class="field-select" id="f2">
+            ${PROP_TYPES.map(t => `<option value="${t.id}">${t.label}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field-group"><label class="field-label">Ubicación</label><input class="field-input" id="f3" placeholder="Ej. Uruapan, Mich." /></div>
+        <div class="field-group"><label class="field-label">Propietario</label><input class="field-input" id="f4" placeholder="Ej. Juan Pérez López" /></div>
+        <div class="field-group"><label class="field-label">Co-propietarios <span style="font-weight:400;color:var(--text3)">(opcional)</span></label>
+          <input class="field-input" id="f5" placeholder="Ej. María García, Luis Torres" />
+          <div class="field-note">Si son varios, sepáralos con coma</div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">Link carpeta Google Drive <span style="font-weight:400;color:var(--text3)">(opcional si Drive conectado)</span></label>
+          <input class="field-input" id="f6" placeholder="https://drive.google.com/drive/folders/..." ${driveToken?'disabled style="opacity:.5"':''} />
+          ${driveToken ? '<div class="field-note">Se generará automáticamente al guardar.</div>' : ''}
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" onclick="closeModal()">Cancelar</button>
+        <button class="btn primary" onclick="saveProp()"><i class="fa-solid fa-check"></i> Guardar${driveToken?' y crear en Drive':''}</button>
+      </div>`;
+  } else if (type === 'edit-prop' && p) {
+    inner = `
+      <div class="modal-header"><span class="modal-title">Editar propiedad</span><span class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span></div>
+      <div class="modal-body">
+        <div class="field-group"><label class="field-label">Nombre *</label><input class="field-input" id="f1" value="${escHtml(p.name)}" /></div>
+        <div class="field-group"><label class="field-label">Tipo de uso</label>
+          <select class="field-select" id="f2">
+            ${PROP_TYPES.map(t => `<option value="${t.id}" ${t.id===(p.type||'otro')?'selected':''}>${t.label}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field-group"><label class="field-label">Ubicación</label><input class="field-input" id="f3" value="${escHtml(p.location||'')}" /></div>
+        <div class="field-group"><label class="field-label">Propietario</label><input class="field-input" id="f4" value="${escHtml(p.owner||'')}" placeholder="Ej. Juan Pérez López" /></div>
+        <div class="field-group"><label class="field-label">Co-propietarios <span style="font-weight:400;color:var(--text3)">(opcional)</span></label>
+          <input class="field-input" id="f5" value="${escHtml(p.coowners||'')}" placeholder="Ej. María García, Luis Torres" />
+          <div class="field-note">Si son varios, sepáralos con coma</div>
+        </div>
+        <div class="field-group"><label class="field-label">Link carpeta Google Drive</label><input class="field-input" id="f6" value="${escHtml(p.driveUrl||'')}" /></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn danger" onclick="deleteProp('${p.id}')"><i class="fa-solid fa-trash"></i> Eliminar</button>
+        <button class="btn" onclick="closeModal()">Cancelar</button>
+        <button class="btn primary" onclick="updateProp('${p.id}')"><i class="fa-solid fa-check"></i> Guardar</button>
+      </div>`;
+  } else if (type === 'add-doc' && p) {
+    inner = `
+      <div class="modal-header"><span class="modal-title">Agregar documento<br><small style="font-weight:400;font-size:13px;color:var(--text3)">${escHtml(p.name)}</small></span><span class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span></div>
+      <div class="modal-body">
+        <div class="field-group"><label class="field-label">Nombre del documento *</label><input class="field-input" id="f1" placeholder="Ej. Predial 1er Bimestre 2025" /></div>
+        <div class="field-group"><label class="field-label">Categoría</label><select class="field-select" id="f2">${CATS.map(c=>`<option value="${c.id}">${c.label}</option>`).join('')}</select></div>
+        <div class="field-group"><label class="field-label">Tipo de archivo</label><select class="field-select" id="f3"><option value="pdf">PDF</option><option value="doc">Documento Word / texto</option><option value="img">Imagen</option><option value="xls">Hoja de cálculo</option></select></div>
+        <div class="field-group"><label class="field-label">Link Google Drive</label><input class="field-input" id="f4" placeholder="https://drive.google.com/file/d/..." /></div>
+        <div class="field-group"><label class="field-label">Fecha del documento</label><input class="field-input" type="date" id="f5" /></div>
+        <div class="field-group"><label class="field-label accent">Fecha de vencimiento <span style="font-weight:400;font-size:10px;color:var(--text3)">(activa alertas)</span></label><input class="field-input" type="date" id="f6" /><div class="field-note">Déjalo vacío si el documento no vence</div></div>
+        <div class="field-group"><label class="field-label">Notas</label><input class="field-input" id="f7" placeholder="Referencia, folio, notaría, etc." /></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" onclick="closeModal()">Cancelar</button>
+        <button class="btn primary" onclick="saveDoc('${p.id}')"><i class="fa-solid fa-check"></i> Guardar</button>
+      </div>`;
+  } else if (type === 'edit-doc' && p && d) {
+    inner = `
+      <div class="modal-header"><span class="modal-title">Editar documento</span><span class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span></div>
+      <div class="modal-body">
+        <div class="field-group"><label class="field-label">Nombre del documento *</label><input class="field-input" id="f1" value="${escHtml(d.name)}" /></div>
+        <div class="field-group"><label class="field-label">Categoría</label><select class="field-select" id="f2">${CATS.map(c=>`<option value="${c.id}" ${c.id===d.cat?'selected':''}>${c.label}</option>`).join('')}</select></div>
+        <div class="field-group"><label class="field-label">Tipo de archivo</label><select class="field-select" id="f3"><option value="pdf" ${d.type==='pdf'?'selected':''}>PDF</option><option value="doc" ${d.type==='doc'?'selected':''}>Documento Word / texto</option><option value="img" ${d.type==='img'?'selected':''}>Imagen</option><option value="xls" ${d.type==='xls'?'selected':''}>Hoja de cálculo</option></select></div>
+        <div class="field-group"><label class="field-label">Link Google Drive</label><input class="field-input" id="f4" value="${escHtml(d.url||'')}" /></div>
+        <div class="field-group"><label class="field-label">Fecha del documento</label><input class="field-input" type="date" id="f5" value="${d.date||''}" /></div>
+        <div class="field-group"><label class="field-label accent">Fecha de vencimiento</label><input class="field-input" type="date" id="f6" value="${d.expires||''}" /></div>
+        <div class="field-group"><label class="field-label">Notas</label><input class="field-input" id="f7" value="${escHtml(d.notes||'')}" /></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn danger" onclick="deleteDoc('${p.id}','${d.id}')"><i class="fa-solid fa-trash"></i> Eliminar</button>
+        <button class="btn" onclick="closeModal()">Cancelar</button>
+        <button class="btn primary" onclick="updateDoc('${p.id}','${d.id}')"><i class="fa-solid fa-check"></i> Guardar</button>
+      </div>`;
+  }
+
+  if (!inner) return;
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay';
+  overlay.id = 'modalOverlay';
+  overlay.onclick = e => { if (e.target === overlay) closeModal(); };
+  overlay.innerHTML = `<div class="modal">${inner}</div>`;
+  document.getElementById('modalContainer').appendChild(overlay);
+  setTimeout(() => overlay.querySelector('.field-input, .field-select')?.focus(), 80);
+}
+
+function closeModal() {
+  const m = document.getElementById('modalOverlay');
+  if (m) m.remove();
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+// ════════════════════════════════════════════
+// GOOGLE DRIVE INTEGRATION
+// ════════════════════════════════════════════
+const DRIVE_CLIENT_ID  = '461019868028-qjvpv0vrdr9s8g8nchole4hroooarvg4.apps.googleusercontent.com';
+const DRIVE_SCOPE      = 'https://www.googleapis.com/auth/drive';
+const PARENT_FOLDER_ID = '1eLdfHjfffS8cEH87z8nhCENOJGvP6z3x'; // JOMALE DOCUMENTOS
+
+let driveToken    = null;
+let tokenClient   = null;
+let driveUserEmail = null;
+
+// Sub-carpetas que se crean dentro de cada propiedad
+const PROP_FOLDERS = [
+  '01 - Escrituras y Títulos',
+  '02 - Predial',
+  '03 - Servicios',          // índice 2 → se le agregan hijos
+  '04 - Adeudos e Hipotecas',
+  '05 - Contratos y Arrendamientos',
+  '06 - Seguros',
+  '07 - Permisos y Licencias',
+  '08 - Otros',
+];
+const SERVICIOS_CHILDREN = ['Agua', 'Luz - CFE', 'Gas'];
+
+function initDriveClient() {
+  if (!window.google?.accounts?.oauth2) {
+    setTimeout(initDriveClient, 500);
+    return;
+  }
+  tokenClient = google.accounts.oauth2.initTokenClient({
+    client_id: DRIVE_CLIENT_ID,
+    scope: DRIVE_SCOPE,
+    callback: async (resp) => {
+      if (resp.error) { toast('Error al conectar con Drive', 'red'); return; }
+      driveToken = resp.access_token;
+      // Obtener email del usuario
+      try {
+        const info = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', {
+          headers: { Authorization: `Bearer ${driveToken}` }
+        }).then(r => r.json());
+        driveUserEmail = info.email;
+      } catch(e) {}
+      updateDriveBar(true);
+      toast(`Drive conectado — ${driveUserEmail || ''}`);
+      // Sincronizar: cargar datos compartidos desde Drive
+      await syncPullFromDrive();
+    },
+  });
+}
+
+function driveAuth() {
+  if (driveToken) { driveDisconnect(); return; }
+  if (!tokenClient) { toast('Cargando cliente de Google…', ''); setTimeout(driveAuth, 800); return; }
+  tokenClient.requestAccessToken({ prompt: 'consent' });
+}
+
+function driveDisconnect() {
+  if (driveToken) google.accounts.oauth2.revoke(driveToken);
+  driveToken = null; driveUserEmail = null;
+  updateDriveBar(false);
+  toast('Drive desconectado');
+}
+
+function updateDriveBar(connected) {
+  const bar  = document.getElementById('driveBar');
+  const text = document.getElementById('driveBarText');
+  const btn  = document.getElementById('driveConnectBtn');
+  const syncBar = document.getElementById('syncBar');
+  if (connected) {
+    bar.classList.add('connected');
+    text.textContent = driveUserEmail || 'Drive conectado';
+    btn.innerHTML = '<i class="fa-solid fa-right-from-bracket"></i> Salir';
+    btn.classList.add('disconnect');
+    if (syncBar) syncBar.style.display = 'flex';
+  } else {
+    bar.classList.remove('connected');
+    text.textContent = 'Sin conectar a Drive';
+    btn.innerHTML = '<i class="fa-brands fa-google-drive"></i> Conectar';
+    btn.classList.remove('disconnect');
+    if (syncBar) syncBar.style.display = 'none';
+    syncFileId = null;
+  }
+}
+
+// Crea una carpeta en Drive y devuelve su ID y URL
+async function driveCreateFolder(name, parentId) {
+  const res = await fetch('https://www.googleapis.com/drive/v3/files', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${driveToken}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      name,
+      mimeType: 'application/vnd.google-apps.folder',
+      parents: [parentId],
+    }),
+  });
+  if (res.status === 401) { handleTokenExpired(); throw new Error('TOKEN_EXPIRED'); }
+  if (!res.ok) throw new Error(`Drive error ${res.status}`);
+  return res.json(); // { id, name, ... }
+}
+
+// Sesión de Drive expirada (el token dura ~1 hora)
+function handleTokenExpired() {
+  driveToken = null;
+  updateDriveBar(false);
+  toast('Sesión de Drive expirada — vuelve a conectar', 'red');
+}
+
+// Crea la estructura completa para una propiedad nueva
+async function driveCreatePropertyFolders(propName) {
+  // 1. Carpeta raíz de la propiedad
+  const root = await driveCreateFolder(propName, PARENT_FOLDER_ID);
+  const rootUrl = `https://drive.google.com/drive/folders/${root.id}`;
+
+  // 2. Subcarpetas
+  for (const folderName of PROP_FOLDERS) {
+    const sub = await driveCreateFolder(folderName, root.id);
+    // 3. Si es Servicios, crear Agua/Luz/Gas adentro
+    if (folderName === '03 - Servicios') {
+      for (const child of SERVICIOS_CHILDREN) {
+        await driveCreateFolder(child, sub.id);
+      }
+    }
+  }
+
+  return rootUrl;
+}
+
+// Extrae el ID de carpeta desde una URL de Drive
+function driveGetFolderId(url) {
+  if (!url) return null;
+  const match = url.match(/folders\/([a-zA-Z0-9_-]+)/);
+  return match ? match[1] : null;
+}
+
+// Manda una carpeta a la papelera de Drive (reversible y más seguro que eliminar)
+async function driveTrashFolder(folderId) {
+  const res = await fetch(`https://www.googleapis.com/drive/v3/files/${folderId}`, {
+    method: 'PATCH',
+    headers: {
+      Authorization: `Bearer ${driveToken}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ trashed: true }),
+  });
+  if (res.status === 401) { handleTokenExpired(); throw new Error('TOKEN_EXPIRED'); }
+  if (!res.ok && res.status !== 404) throw new Error(`Drive error ${res.status}`);
+}
+
+// ════════════════════════════════════════════
+// SINCRONIZACIÓN CON DRIVE (datos compartidos)
+// ════════════════════════════════════════════
+const SYNC_FILENAME = 'bienes_raices_datos.json';
+let syncFileId = null;       // ID del archivo JSON en Drive
+let syncInProgress = false;
+
+// Busca el archivo de datos en la carpeta principal de Drive
+async function syncFindFile() {
+  const q = encodeURIComponent(`name='${SYNC_FILENAME}' and '${PARENT_FOLDER_ID}' in parents and trashed=false`);
+  const res = await fetch(`https://www.googleapis.com/drive/v3/files?q=${q}&fields=files(id,name,modifiedTime)`, {
+    headers: { Authorization: `Bearer ${driveToken}` },
+  });
+  if (res.status === 401) { handleTokenExpired(); throw new Error('TOKEN_EXPIRED'); }
+  if (!res.ok) throw new Error(`Drive error ${res.status}`);
+  const data = await res.json();
+  return data.files && data.files.length ? data.files[0] : null;
+}
+
+// Descarga el contenido del archivo de datos
+async function syncDownload(fileId) {
+  const res = await fetch(`https://www.googleapis.com/drive/v3/files/${fileId}?alt=media`, {
+    headers: { Authorization: `Bearer ${driveToken}` },
+  });
+  if (res.status === 401) { handleTokenExpired(); throw new Error('TOKEN_EXPIRED'); }
+  if (!res.ok) throw new Error(`Drive error ${res.status}`);
+  return res.json();
+}
+
+// Crea el archivo de datos por primera vez
+async function syncCreateFile(payload) {
+  const metadata = { name: SYNC_FILENAME, parents: [PARENT_FOLDER_ID], mimeType: 'application/json' };
+  const boundary = 'bnd' + Math.random().toString(36).slice(2);
+  const body =
+    `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(metadata)}\r\n` +
+    `--${boundary}\r\nContent-Type: application/json\r\n\r\n${JSON.stringify(payload)}\r\n` +
+    `--${boundary}--`;
+  const res = await fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${driveToken}`, 'Content-Type': `multipart/related; boundary=${boundary}` },
+    body,
+  });
+  if (res.status === 401) { handleTokenExpired(); throw new Error('TOKEN_EXPIRED'); }
+  if (!res.ok) throw new Error(`Drive error ${res.status}`);
+  const data = await res.json();
+  return data.id;
+}
+
+// Sobrescribe el contenido del archivo de datos existente
+async function syncUpdateFile(fileId, payload) {
+  const res = await fetch(`https://www.googleapis.com/upload/drive/v3/files/${fileId}?uploadType=media`, {
+    method: 'PATCH',
+    headers: { Authorization: `Bearer ${driveToken}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  });
+  if (res.status === 401) { handleTokenExpired(); throw new Error('TOKEN_EXPIRED'); }
+  if (!res.ok) throw new Error(`Drive error ${res.status}`);
+}
+
+// CARGAR: trae los datos compartidos desde Drive al abrir/conectar
+async function syncPullFromDrive() {
+  if (!driveToken) return;
+  setSyncStatus('syncing', 'Sincronizando…');
+  try {
+    const file = await syncFindFile();
+    if (file) {
+      syncFileId = file.id;
+      const remote = await syncDownload(file.id);
+      const props = remote.props || [];
+      if (Array.isArray(props)) {
+        state.props = props;
+        state.props.forEach(p => {
+          p.name = clean(p.name); p.location = clean(p.location);
+          p.owner = clean(p.owner); p.coowners = clean(p.coowners);
+          (p.docs||[]).forEach(d => { d.name = clean(d.name); d.notes = clean(d.notes); });
+        });
+        saveData(true); // guarda en localStorage como caché, sin re-subir
+        render();
+        setSyncStatus('ok', 'Sincronizado');
+        toast('Datos sincronizados desde Drive');
+      }
+    } else {
+      // No existe aún: crear con los datos locales actuales
+      syncFileId = await syncCreateFile({ version:1, updatedAt:new Date().toISOString(), props: state.props });
+      setSyncStatus('ok', 'Sincronizado');
+      toast('Archivo de datos creado en Drive');
+    }
+  } catch(e) {
+    console.error(e);
+    if (e.message !== 'TOKEN_EXPIRED') { setSyncStatus('error', 'Error de sync'); toast('No se pudo sincronizar con Drive', 'red'); }
+  }
+}
+
+// GUARDAR: sube los datos a Drive (con debounce para no saturar)
+let syncPushTimer = null;
+function syncPushToDrive() {
+  if (!driveToken || !syncFileId) return;
+  clearTimeout(syncPushTimer);
+  setSyncStatus('syncing', 'Guardando…');
+  syncPushTimer = setTimeout(async () => {
+    try {
+      await syncUpdateFile(syncFileId, { version:1, updatedAt:new Date().toISOString(), props: state.props });
+      setSyncStatus('ok', 'Sincronizado');
+    } catch(e) {
+      console.error(e);
+      if (e.message !== 'TOKEN_EXPIRED') { setSyncStatus('error', 'Error al guardar'); }
+    }
+  }, 1200);
+}
+
+// Indicador visual de estado de sincronización
+function setSyncStatus(status, text) {
+  const el = document.getElementById('syncStatus');
+  if (!el) return;
+  const map = {
+    syncing: { icon:'fa-arrows-rotate fa-spin', color:'var(--text3)' },
+    ok:      { icon:'fa-circle-check',           color:'var(--green)' },
+    error:   { icon:'fa-circle-exclamation',     color:'var(--red)' },
+  };
+  const m = map[status] || map.ok;
+  el.innerHTML = `<i class="fa-solid ${m.icon}" style="color:${m.color};font-size:11px"></i> <span style="color:${m.color}">${text}</span>`;
+  el.style.display = 'flex';
+}
+
+// ════════════════════════════════════════════
+// CRUD
+// ════════════════════════════════════════════
+function val(id) { return (document.getElementById(id)?.value || '').trim(); }
+// Sanitiza texto del usuario: remueve < > que romperían el HTML al renderizar
+function clean(s) { return (s || '').replace(/[<>]/g, ''); }
+function cleanUrl(s) { s = (s || '').trim(); return /^https?:\/\//.test(s) ? s.replace(/['"<>]/g, '') : ''; }
+function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+async function saveProp() {
+  const name = clean(val('f1')); if (!name) { alert('El nombre es obligatorio'); return; }
+  const type      = val('f2') || 'otro';
+  const location  = clean(val('f3'));
+  const owner     = clean(val('f4'));
+  const coowners  = clean(val('f5'));
+  const manualUrl = cleanUrl(val('f6'));
+
+  const saveBtn = document.querySelector('#modalOverlay .btn.primary');
+  if (saveBtn) { saveBtn.disabled = true; saveBtn.innerHTML = '<span class="spinner"></span> Guardando…'; }
+
+  let driveUrl = manualUrl;
+
+  if (driveToken && !manualUrl) {
+    try {
+      toast('Creando carpetas en Drive…');
+      driveUrl = await driveCreatePropertyFolders(name);
+      toast('Carpetas creadas en Drive ✓');
+    } catch(e) {
+      console.error(e);
+      toast('No se pudo crear en Drive — propiedad guardada sin link', 'red');
+    }
+  }
+
+  state.props.push({ id:uid(), name, type, location, owner, coowners, driveUrl: driveUrl || '', docs:[] });
+  saveData(); closeModal(); render();
+  toast(driveUrl && driveUrl.includes('drive') ? `"${name}" creada con carpeta en Drive` : `Propiedad "${name}" creada`);
+}
+function updateProp(id) {
+  const name = clean(val('f1')); if (!name) { alert('El nombre es obligatorio'); return; }
+  const p = state.props.find(x => x.id === id);
+  p.name     = name;
+  p.type     = val('f2') || 'otro';
+  p.location = clean(val('f3'));
+  p.owner    = clean(val('f4'));
+  p.coowners = clean(val('f5'));
+  p.driveUrl = cleanUrl(val('f6'));
+  saveData(); closeModal(); render(); toast('Propiedad actualizada');
+}
+async function deleteProp(id) {
+  const p = state.props.find(x => x.id === id);
+  if (!p) return;
+
+  const folderId  = driveGetFolderId(p.driveUrl);
+  const hasDrive  = !!(driveToken && folderId);
+  const driveNote = hasDrive
+    ? '\n\nLa carpeta correspondiente en Google Drive también se moverá a la papelera.'
+    : '';
+
+  if (!confirm(`¿Eliminar "${p.name}" y todos sus documentos del índice?${driveNote}\n\nEsta acción no se puede deshacer.`)) return;
+
+  // Eliminar del índice local primero
+  state.props = state.props.filter(x => x.id !== id);
+  if (state.selProp === id) { state.selProp = null; state.view = 'dashboard'; }
+  saveData(); closeModal(); render();
+
+  // Mover carpeta a papelera de Drive si está conectado
+  if (hasDrive) {
+    try {
+      toast('Moviendo carpeta a papelera de Drive…');
+      await driveTrashFolder(folderId);
+      toast(`"${p.name}" eliminada — carpeta en papelera de Drive`, 'red');
+    } catch(e) {
+      console.error(e);
+      toast(`"${p.name}" eliminada del índice — no se pudo mover en Drive`, 'red');
+    }
+  } else {
+    toast(`Propiedad "${p.name}" eliminada`, 'red');
+  }
+}
+function saveDoc(pid) {
+  const name = clean(val('f1')); if (!name) { alert('El nombre es obligatorio'); return; }
+  const p = state.props.find(x => x.id === pid);
+  p.docs.push({ id:uid(), name, cat:val('f2'), type:val('f3'), url:cleanUrl(val('f4')), date:val('f5'), expires:val('f6'), notes:clean(val('f7')) });
+  saveData(); closeModal(); state.view = 'prop'; state.selProp = pid; render(); toast('Documento agregado');
+}
+function updateDoc(pid, did) {
+  const name = clean(val('f1')); if (!name) { alert('El nombre es obligatorio'); return; }
+  const p = state.props.find(x => x.id === pid);
+  const d = p.docs.find(x => x.id === did);
+  d.name=name; d.cat=val('f2'); d.type=val('f3'); d.url=cleanUrl(val('f4')); d.date=val('f5'); d.expires=val('f6'); d.notes=clean(val('f7'));
+  saveData(); closeModal(); render(); toast('Documento actualizado');
+}
+function deleteDoc(pid, did) {
+  if (!confirm('¿Eliminar este documento del índice?')) return;
+  const p = state.props.find(x => x.id === pid);
+  p.docs = p.docs.filter(x => x.id !== did);
+  saveData(); closeModal(); render(); toast('Documento eliminado', 'red');
+}
+
+// ════════════════════════════════════════════
+// RESPALDO — EXPORTAR / IMPORTAR
+// ════════════════════════════════════════════
+function exportData() {
+  const data = {
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    props: state.props,
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  const today = new Date().toISOString().slice(0,10);
+  a.download = `bienes_raices_respaldo_${today}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast('Respaldo descargado');
+}
+
+function importData(input) {
+  const file = input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try {
+      const data = JSON.parse(e.target.result);
+      const props = data.props || data; // soporta formato con o sin envoltura
+      if (!Array.isArray(props)) throw new Error('Formato inválido');
+      if (!confirm(`El respaldo contiene ${props.length} propiedad${props.length!==1?'es':''}.\n\n¿Reemplazar los datos actuales con este respaldo?`)) { input.value=''; return; }
+      state.props = props;
+      // sanitizar
+      state.props.forEach(p => {
+        p.name = clean(p.name); p.location = clean(p.location);
+        p.owner = clean(p.owner); p.coowners = clean(p.coowners);
+        (p.docs||[]).forEach(d => { d.name = clean(d.name); d.notes = clean(d.notes); });
+      });
+      saveData(); render();
+      toast('Respaldo restaurado correctamente');
+    } catch(err) {
+      console.error(err);
+      alert('El archivo no es un respaldo válido de la app.');
+    }
+    input.value = '';
+  };
+  reader.readAsText(file);
+}
+
+// ════════════════════════════════════════════
+// INIT
+// ════════════════════════════════════════════
+loadData();
+initDriveClient();
+</script>
+</body>
+</html>
